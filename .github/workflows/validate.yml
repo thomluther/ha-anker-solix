@@ -35,3 +35,10 @@ jobs:
             category: "integration"
             # Remove this 'ignore' key when you have added brand images for your integration to https://github.com/home-assistant/brands
             #ignore: "brands"
+
+  removals:
+    name: "Breakage Radar"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: Booyaka101/hass-breakage-radar@v1.9.1
