@@ -42,3 +42,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: Booyaka101/hass-breakage-radar@v1.9.1
+        with:
+          fail-on: imminent    # already released, or within window-days
+          window-days: "90"
