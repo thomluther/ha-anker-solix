@@ -43,7 +43,12 @@ from .entity import (
     get_AnkerSolixSystemInfo,
     get_AnkerSolixVehicleInfo,
 )
-from .solixapi.apitypes import SolarbankAiemsStatus, SolixDeviceType, SolixNetworkStatus
+from .solixapi.apitypes import (
+    ApiCategories,
+    SolarbankAiemsStatus,
+    SolixDeviceType,
+    SolixNetworkStatus,
+)
 from .solixapi.helpers import get_enum_name
 from .solixapi.mqtt_device import SolixMqttDevice
 
@@ -323,6 +328,8 @@ ACCOUNT_SENSORS = [
             if bool(val)
             else "off",
         },
+        force_creation=True,
+        exclude_fn=lambda s, _: not ({ApiCategories.account_info} - s),
     ),
     # This should be shown only when testmode is active
     AnkerSolixBinarySensorDescription(
