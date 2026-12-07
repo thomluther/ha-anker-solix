@@ -141,7 +141,7 @@
                 "title": "Anker Solix Optionen",
                 "description": "Ändere die Nutzung der Hub Konfiguration",
                 "data": {
-                    "exclude": "Ausschliesbare Entitäts-Kategorien"
+                    "exclude": "Ausschließbare Entitäts-Kategorien"
                 },
                 "data_description": {
                     "exclude": "Abhängig von den oben angezeigten ausgeschlossenen Kategorien kann die Anzahl der Entitäten und Api Anfragen reduziert werden (besonders für Energie Kategorien)"
@@ -152,7 +152,7 @@
                         "description": "Ändere Optionen der Anker Power Cloud Server Api",
                         "data": {
                             "scan_interval": "Update Intervall",
-                            "dev_interval_mult": "Interval Multiplikator für Gerätedetails",
+                            "dev_interval_mult": "Intervall Multiplikator für Gerätedetails",
                             "delay_time": "Verzögerung für aufeinanderfolgende Api Anfragen",
                             "timeout": "Zeitüberschreitung für Api Anfragen",
                             "endpoint_limit": "Limit für Endpunktanfragen pro Minute (0 = deaktiviert)",
@@ -187,7 +187,7 @@
                             "mqtt_test_speed": "Geschwindigkeitsfaktor für MQTT Nachrichtensimulation"
                         },
                         "data_description": {
-                            "testmode": "Im Testmode benutzt die Konfiguration lediglich die json Dateien im ausgewählen Ordner zum Erstellen der Geräte und Sensoren für Testzwecke. Eine Server Kommunikation findet dann nicht mehr statt.",
+                            "testmode": "Im Testmode benutzt die Konfiguration lediglich die json Dateien im ausgewählten Ordner zum Erstellen der Geräte und Sensoren für Testzwecke. Eine Server Kommunikation findet dann nicht mehr statt.",
                             "mqtt_test_speed": "Falls der Ordner eine Abfolge an MQTT Dateien enthält, werden diese mit dem gewählten Geschwindigkeitsfaktor simuliert."
                         }
                     }
@@ -225,7 +225,7 @@
                         "description": "Ändere Optionen der Anker Power Cloud Server Api",
                         "data": {
                             "scan_interval": "Update Intervall",
-                            "dev_interval_mult": "Interval Multiplikator für Gerätedetails",
+                            "dev_interval_mult": "Intervall Multiplikator für Gerätedetails",
                             "delay_time": "Verzögerung für aufeinanderfolgende Api Anfragen",
                             "timeout": "Zeitüberschreitung für Api Anfragen",
                             "endpoint_limit": "Limit für Endpunktanfragen pro Minute (0 = deaktiviert)",
@@ -260,7 +260,7 @@
                             "mqtt_test_speed": "Geschwindigkeitsfaktor für MQTT Nachrichtensimulation"
                         },
                         "data_description": {
-                            "testmode": "Im Testmode benutzt die Konfiguration lediglich die json Dateien im ausgewählen Ordner zum Erstellen der Geräte und Sensoren für Testzwecke. Eine Server Kommunikation findet dann nicht mehr statt.",
+                            "testmode": "Im Testmode benutzt die Konfiguration lediglich die json Dateien im ausgewählten Ordner zum Erstellen der Geräte und Sensoren für Testzwecke. Eine Server Kommunikation findet dann nicht mehr statt.",
                             "mqtt_test_speed": "Falls der Ordner eine Abfolge an MQTT Dateien enthält, werden diese mit dem gewählten Geschwindigkeitsfaktor simuliert."
                         }
                     }
@@ -558,7 +558,7 @@
                 }
             },
             "disaster_support": {
-                "name": "Katasstrophenunterstützung",
+                "name": "Katastrophenunterstützung",
                 "state": {
                     "on": "Aktiv",
                     "off": "Inaktiv"
@@ -860,14 +860,14 @@
                 }
             },
             "ac_output_mode": {
-                "name": "AC Ausgansmodus",
+                "name": "AC Ausgangsmodus",
                 "state": {
                     "normal": "Normal",
                     "smart": "Smart"
                 }
             },
             "dc_12v_output_mode": {
-                "name": "DC 12V Ausgansmodus",
+                "name": "DC 12V Ausgangsmodus",
                 "state": {
                     "normal": "Normal",
                     "smart": "Smart"
@@ -2723,7 +2723,7 @@
                 "name": "Batteriespannung"
             },
             "disaster_status": {
-                "name": "Katasstrophenstatus",
+                "name": "Katastrophenstatus",
                 "state": {
                     "inactive": "Inaktiv",
                     "progressing": "Laufend",
@@ -3109,7 +3109,7 @@
                     "description": "Wochentage für das definierte Zeitintervall (ignoriert für Solarbank 1)"
                 },
                 "load_type": {
-                    "name": "Lasttvorgabe Typ",
+                    "name": "Lastvorgabe Typ",
                     "description": "Art der Lastvorgabe (ignoriert für Solarbank 1 und 2)"
                 },
                 "appliance_load": {
@@ -3122,7 +3122,7 @@
                 },
                 "allow_export": {
                     "name": "Export erlauben",
-                    "description": "Bei Deaktivierung wird der Akku nicht entladen, bzw. bei vorhadenem MI80 Wechselrichter oder installiertem 0 W Schalter die Ladepriorität genutzt ohne Abgabe ans Haus (ignoriert für Solarbank 2+)"
+                    "description": "Bei Deaktivierung wird der Akku nicht entladen, bzw. bei vorhandenem MI80 Wechselrichter oder installiertem 0 W Schalter die Ladepriorität genutzt ohne Abgabe ans Haus (ignoriert für Solarbank 2+)"
                 },
                 "discharge_priority": {
                     "name": "Entladepriorität",
@@ -3169,7 +3169,7 @@
                     "description": "Wochentage für das definierte Zeitintervall (ignoriert für Solarbank 1)"
                 },
                 "load_type": {
-                    "name": "Lasttvorgabe Typ",
+                    "name": "Lastvorgabe Typ",
                     "description": "Art der Lastvorgabe (ignoriert für Solarbank 1 und 2)"
                 },
                 "appliance_load": {
@@ -3182,7 +3182,7 @@
                 },
                 "allow_export": {
                     "name": "Export erlauben",
-                    "description": "Bei Deaktivierung wird der Akku nicht entladen, bzw. bei vorhadenem MI80 Wechselrichter oder installiertem 0 W Schalter die Ladepriorität genutzt ohne Abgabe ans Haus (ignoriert für Solarbank 2+)"
+                    "description": "Bei Deaktivierung wird der Akku nicht entladen, bzw. bei vorhandenem MI80 Wechselrichter oder installiertem 0 W Schalter die Ladepriorität genutzt ohne Abgabe ans Haus (ignoriert für Solarbank 2+)"
                 },
                 "discharge_priority": {
                     "name": "Entladepriorität",
@@ -3248,7 +3248,7 @@
                 },
                 "end_hour": {
                     "name": "Endstunde",
-                    "description": "Endstunde der zu ändernden Tagesart (Minuten und Sekunden werden ignoriert). Für 24:00 muss 23:59 eingeben werden"
+                    "description": "Endstunde der zu ändernden Tagesart (Minuten und Sekunden werden ignoriert). Für 24:00 muss 23:59 eingegeben werden"
                 },
                 "tariff": {
                     "name": "Tarifsart",
@@ -3292,7 +3292,7 @@
           "message": "{entity_id} kann nicht auf {value} erhöht werden weil die letzte Änderung vor weniger als {delay} Sekunden gemacht wurde"
         },
         "out_of_range": {
-            "message": "{entity_id} kann nicht auf {value} geändert werden weil es ausserhalb des erlaubten Bereiches von {min}-{max} liegt"
+            "message": "{entity_id} kann nicht auf {value} geändert werden weil es außerhalb des erlaubten Bereiches von {min}-{max} liegt"
         },
         "active_testmode": {
             "message": "{entity_id} kann nicht benutzt werden solange die Konfiguration im Testmodus ist"
