@@ -41,7 +41,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: Booyaka101/hass-breakage-radar@v1.9.1
+      - uses: Booyaka101/hass-breakage-radar@v1.24.6
         with:
           fail-on: imminent    # already released, or within window-days
           window-days: "90"
