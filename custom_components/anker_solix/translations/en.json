@@ -1089,7 +1089,7 @@
             "priority_circuit_x": {
                 "name": "Priority circuit {id}",
                 "state": {
-                    "fix": "Immuable",
+                    "fix": "Immutable",
                     "must_have": "Must have",
                     "nice_to_have": "Nice to have",
                     "unknown": "Unknown"
@@ -2512,7 +2512,7 @@
                         "name": "SoC %"
                     },
                     "temperature": {
-                        "name": "Temperatur °C"
+                        "name": "Temperature °C"
                     }
                 }
             },
