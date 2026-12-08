@@ -12,7 +12,11 @@ from homeassistant.core import CALLBACK_TYPE, HomeAssistant, callback
 from homeassistant.exceptions import ConfigEntryAuthFailed
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.event import async_call_later, async_track_time_interval
-from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+from homeassistant.helpers.update_coordinator import (
+    DataUpdateCoordinator,
+    UpdateFailed,
+    UpdateFailedUnreachable,
+)
 
 from .api_client import (
     AnkerSolixApiClient,
@@ -137,7 +141,7 @@ class AnkerSolixDataUpdateCoordinator(DataUpdateCoordinator):
         except AnkerSolixApiClientCommunicationError as exception:
             # If the API is providing backoff signals, these can be honored via the retry_after parameter
             # This parameter will be ignored on first refresh during config entry setup
-            raise UpdateFailed(retry_after=60) from exception
+            raise UpdateFailedUnreachable(retry_after=60) from exception
         except AnkerSolixApiClientError as exception:
             raise UpdateFailed(exception) from exception
         else:
