@@ -1736,7 +1736,7 @@ async def get_device_energy_offset(
         )
         # Add energy data update timestamp in local TZ
         update_time = int(
-            data.get("update_time", 0)
+            (data.get("update_time") or 0)
             if not fromFile
             else (last.timestamp() - offsetData["energy_offset_tz"])
             if last

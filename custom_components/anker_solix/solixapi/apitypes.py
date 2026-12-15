@@ -1771,11 +1771,11 @@ class SolixDefaults:
     PPS_BACKUP_SOC_DEF: int = 6
     # SOLIX Devices supporting device energy queries
     DEVICE_ENERGY: ClassVar[set[str]] = {
-        "A1763",  # C1000 Gen 2
-        "A1765",  # C1000X Gen 2
-        "AS100",  # C1000X Gen 2 LE
-        "A1783",  # C2000 Gen 2
-        "A1785",  # C2000X Gen 2
+        # "A1763",  # C1000 Gen 2
+        # "A1765",  # C1000X Gen 2
+        # "AS100",  # C1000X Gen 2 LE
+        # "A1783",  # C2000 Gen 2
+        # "A1785",  # C2000X Gen 2
         "AS220",  # S2000
     }
 
