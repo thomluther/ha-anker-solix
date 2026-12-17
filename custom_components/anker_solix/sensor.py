@@ -4611,7 +4611,7 @@ class AnkerSolixSensor(CoordinatorEntity, SensorEntity):
                     api_prio=not mdev.device.get(MQTT_OVERLAY),
                     fromFile=self.coordinator.client.testmode(),
                 )
-                ignore_invalid = mdev.device.get(MQTT_OVERLAY) and mdev.is_connected
+                ignore_invalid = mdev.device.get(MQTT_OVERLAY) and mdev.is_connected()
             key = self.entity_description.json_key
             with suppress(ValueError, TypeError):
                 # update sensor unit if described by function
