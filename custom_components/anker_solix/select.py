@@ -27,7 +27,11 @@ import homeassistant.helpers.config_validation as cv
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.event import async_call_later
 from homeassistant.helpers.restore_state import RestoreEntity
-from homeassistant.helpers.typing import UNDEFINED
+try:
+    # HA 2026.12+: the sentinel is Undefined; the UNDEFINED alias is removed in 2027.12
+    from homeassistant.helpers.typing import Undefined as UNDEFINED
+except ImportError:  # HA < 2026.12
+    from homeassistant.helpers.typing import UNDEFINED
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import (
