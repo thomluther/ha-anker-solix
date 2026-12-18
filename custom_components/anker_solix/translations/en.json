@@ -2432,6 +2432,25 @@
                     }
                 }
             },
+            "wireless_x_power": {
+                "name": "Wireless charging power",
+                "state_attributes": {
+                    "port_status": {
+                        "name": "Port status",
+                        "state": {
+                            "inactive": "Inactive",
+                            "charging": "Charging",
+                            "discharging": "Discharging"
+                        }
+                    },
+                    "voltage": {
+                        "name": "Volt"
+                    },
+                    "current": {
+                        "name": "Ampere"
+                    }
+                }
+            },
             "dc_12v_x_power": {
                 "name": "DC 12V port {id} power",
                 "state_attributes": {

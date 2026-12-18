@@ -2209,6 +2209,7 @@ DEVICE_SENSORS = [
             "dc_12v_2",
             "ac_1",
             "ac_2",
+            "wireless",
         ]
     ],
     AnkerSolixSensorDescription(

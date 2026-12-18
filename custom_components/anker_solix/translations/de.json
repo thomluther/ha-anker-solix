@@ -2432,6 +2432,25 @@
                     }
                 }
             },
+            "wireless_x_power": {
+                "name": "Kabellose Ladeleistung",
+                "state_attributes": {
+                    "port_status": {
+                        "name": "Port Status",
+                        "state": {
+                            "inactive": "Inaktiv",
+                            "charging": "Lädt",
+                            "discharging": "Entlädt"
+                        }
+                    },
+                    "voltage": {
+                        "name": "Volt"
+                    },
+                    "current": {
+                        "name": "Ampere"
+                    }
+                }
+            },
             "dc_12v_x_power": {
                 "name": "DC 12V Port {id} Leistung",
                 "state_attributes": {

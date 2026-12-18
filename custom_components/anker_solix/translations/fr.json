@@ -2432,6 +2432,25 @@
                     }
                 }
             },
+            "wireless_x_power": {
+                "name": "Puissance de charge sans fil",
+                "state_attributes": {
+                    "port_status": {
+                        "name": "État du port",
+                        "state": {
+                            "inactive": "Inactif",
+                            "charging": "Recharge",
+                            "discharging": "Décharge"
+                        }
+                    },
+                    "voltage": {
+                        "name": "Volt"
+                    },
+                    "current": {
+                        "name": "Ampère"
+                    }
+                }
+            },
             "dc_12v_x_power": {
                 "name": "CC 12V port {id} puissance",
                 "state_attributes": {
