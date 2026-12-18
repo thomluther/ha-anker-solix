@@ -409,11 +409,17 @@ class AnkerSolixDataUpdateCoordinator(DataUpdateCoordinator):
                 for device_serial in self.data
                 if device_serial == identifier[1]
             ):
-                # remove config entry from device to trigger cleanup
-                dr.async_get(self.hass).async_update_device(
-                    dev_entry.id,
-                    remove_config_entry_id=self.config_entry.entry_id,
-                )
+                device_registry = dr.async_get(self.hass)
+                if hasattr(dev_entry, "config_entry_id"):
+                    # HA 2026.12+: a device belongs to a single config entry, and
+                    # remove_config_entry_id is deprecated (breaks in HA 2027.8)
+                    device_registry.async_remove_device(dev_entry.id)
+                else:
+                    # remove config entry from device to trigger cleanup
+                    device_registry.async_update_device(
+                        dev_entry.id,
+                        remove_config_entry_id=self.config_entry.entry_id,
+                    )
                 self.registered_devices.discard(dev_entry.serial_number)
                 # update MQTT devices and stop scheduled status requests
                 if mdev := self.client.mqtt_devices.pop(dev_entry.serial_number, None):
