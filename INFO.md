@@ -486,7 +486,7 @@ You can consider devices with active MQTT local mode as read only devices. This 
 
 ## Switching between different Anker Power accounts
 
-The integration will setup the entities with unique IDs based on device serials or a combination of serial numbers. This makes them truly unique and provides the advantage that the same entities can be re-used after switching the integration configuration to another shared account. While the entity history is not lost, it implies that you cannot configure different accounts at the same time **once they share a system**. Otherwise, it would cause HA setup errors because of non unique entities. Therefore, new integration hub configurations are validated and not allowed if they share systems or devices with an active hub configuration.
+The integration will setup the entities with unique IDs based on device serials or a combination of serial numbers. This makes them truly unique and provides the advantage that the same entities can be reused after switching the integration configuration to another shared account. While the entity history is not lost, it implies that you cannot configure different accounts at the same time **once they share a system**. Otherwise, it would cause HA setup errors because of non unique entities. Therefore, new integration hub configurations are validated and not allowed if they share systems or devices with an active hub configuration.
 Up to release 2.1.0, if you wanted to switch between your main and shared account, you had to delete first the active configuration and then create a new configuration with the other account. While the devices and entities for the configured account will be created, deleted entities will be re-activated if their data is accessible via Api for the configured account. That means if you switch from your main account to the shared account, only a subset of entities will be re-activated. The other deleted entities and their history data may remain available until your configured HA recorder interval is over. The default HA recorder history interval is 10 days.
 
 Starting with HA 2024.04, there is a new option to 'Reconfigure' an active integration hub configuration. This integration reconfiguration capability has been implemented with integration version 2.1.0 and allows a simplified, direct account reconfiguration from the integration's menu as shown in following example:
@@ -796,9 +796,9 @@ You can specify the solarbank device ID or the entity ID of the solarbank output
   * For example if the update interval will be within an existing larger interval, it will split the existing interval at one or both ends. So the insert of one interval may result in 2 or 3 different intervals for the previous time range.
 * New gaps will not be introduced by schedule updates, but existing gaps will remain if outside of the specified interval
 * If only the boundary between intervals needs to be changed, update only the interval that will increase because updating the interval that shrinks will split the existing interval
-  * When one of the update interval boundaries remains the same as the existing interval, the existing interval values will be re-used for the updated interval in case they were not specified.
+  * When one of the update interval boundaries remains the same as the existing interval, the existing interval values will be reused for the updated interval in case they were not specified.
   * This allows quick interval updates for one boundary or specific parameters only without the need to specify all parameters again
-* All interval parameters are mandatory for a schedule update via the Api. If they are not specified with the action, existing ones will be re-used when it makes sense or following defaults will be applied:
+* All interval parameters are mandatory for a schedule update via the Api. If they are not specified with the action, existing ones will be reused when it makes sense or following defaults will be applied:
   * 100 W Appliance Home load preset in normal preset mode if neither appliance nor device load presets are provided
   * Current weekday or existing plan with current weekday if no weekdays provided (Solarbank 2 only)
   * Allow Export is ON (Solarbank 1 only)
@@ -812,7 +812,7 @@ For Solarbank 2 systems, following weekday rules will be applied:
   * If no schedule exists yet, all weekdays will be used.
 * When a plan exists already containing the current weekday, this plan will be modified
 * When weekdays are provided, they are considered as following:
-  * If an existing plan is a complete subset of provided weekdays, this plan will be re-used. Extra provided days will be added to the plan.
+  * If an existing plan is a complete subset of provided weekdays, this plan will be reused. Extra provided days will be added to the plan.
   * If an existing plan is no complete subset of provided weekdays, the first plan with most overlapping days will be cloned and modified as new plan for the provided weekdays.
 * For the clear schedule action, only the provided weekdays will be removed from existing plans
 * Any existing plan will be curated to avoid that same weekday is defined in different plans
