@@ -6624,7 +6624,7 @@ SOLIXMQTTMAP: Final[dict] = {
                 **CMD_AC_CHARGE_LIMIT["a2"],
                 VALUE_MIN: 100,
                 VALUE_MAX: 1800,
-                VALUE_MAX_STATE: "ac_charge_limit_max",  # adopt limit based on device variant
+                VALUE_MAX_STATE: "ac_input_limit_max",  # adopt limit based on device variant
                 VALUE_STEP: 100,
             }
         },
@@ -6663,7 +6663,7 @@ SOLIXMQTTMAP: Final[dict] = {
                 **CMD_AC_CHARGE_LIMIT["a2"],
                 VALUE_MIN: 100,
                 VALUE_MAX: 1800,
-                VALUE_MAX_STATE: "ac_charge_limit_max",  # adopt limit based on device variant
+                VALUE_MAX_STATE: "ac_input_limit_max",  # adopt limit based on device variant
                 VALUE_STEP: 100,
             }
         },
